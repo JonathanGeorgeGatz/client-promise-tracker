@@ -196,7 +196,7 @@ footer a{color:var(--mute)}
   <div class="wrap">
     <nav class="nav">
       <span class="mark"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="22" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="8"/><path d="M32 10a22 22 0 0 1 20.4 30.2" fill="none" stroke="#42e8e0" stroke-width="8" stroke-linecap="round"/><path d="M47.6 47.6a22 22 0 0 1-25.2 4.2" fill="none" stroke="#ff5fa2" stroke-width="8" stroke-linecap="round"/></svg>The Client Promise Tracker</span>
-      <span class="pill hide-s">● runs offline · nothing leaves this page</span>
+      <span class="pill hide-s">● runs offline · your files stay here</span>
       <span class="sp"></span>
       <a class="hide-s" href="https://jonathangeorgegatz.github.io/tools/" target="_blank" rel="noopener">More free tools</a>
       <button class="tbtn" id="theme" aria-label="Toggle dark mode">◐</button>
@@ -296,7 +296,7 @@ footer a{color:var(--mute)}
 
   <footer>
     <div>Working days are Monday to Friday; it has no holiday calendar. It keeps the ledger — it doesn't send the emails or write the apologies. At Stake is your estimate of the relationship behind a promise, not an invoice.</div>
-    <div>Sample business (Stonebriar Kitchen &amp; Bath) is fictional; every address is @example.com. One file, no internet, no account. Not legal advice.</div>
+    <div>Sample business (Stonebriar Kitchen &amp; Bath) is fictional; every address is @example.com. One file, works offline, no account. Not legal advice.</div>
     <div>Made on <a href="https://www.youtube.com/@jonathangatz" target="_blank" rel="noopener">Build It With AI</a> · <a href="https://jonathangeorgegatz.github.io/tools/" target="_blank" rel="noopener">all the free tools</a></div>
   </footer>
 </main>
@@ -708,4 +708,5 @@ $("print").addEventListener("click",()=>window.print());
 $("theme").addEventListener("click",()=>{const d=document.documentElement;
   d.dataset.theme=(d.dataset.theme==="dark"||(!d.dataset.theme&&matchMedia("(prefers-color-scheme: dark)").matches))?"light":"dark";});
 window.__loaded=true;
-</script></body></html>
+</script><script data-goatcounter="https://classagatz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
